@@ -1,12 +1,12 @@
 # Arbitrum Bridge redesign prototype
 
-A clickable **design prototype** of a unified token and network selector for the Arbitrum bridge.
+A clickable **design prototype** of a unified token and network selector for the Arbitrum Bridge.
 It is **not the live bridge**: wallets, balances, quotes and transactions are simulated, and nothing connects to a real wallet or sends anything on-chain.
 
 - Prototype: https://milobooke.github.io/arbitrum-bridge-prototype/
 - Live bridge: https://portal.arbitrum.io/bridge
 
-Prototype last updated 4 December 2026.
+Prototype last updated 7 December 2026.
 
 ## What the prototype shows
 
@@ -27,13 +27,13 @@ Prototype last updated 4 December 2026.
 - The destination defaults to the same asset as the source until the user picks one. The To side flashes "Matched to your source" when it follows.
 - The destination list leads with the same token on other networks, then tokens the source can deliver. The rest sit under "Needs a different source".
 - "Suggested" marks the default where a network has more than one version of a token, such as USDC and USDC.e.
-- Picking a destination the source can't reach switches the source, with a notice. If no source can reach it, nothing changes.
+- Picking a destination the source can't reach changes the source, with a notice. If no source can reach it, nothing changes.
 - Picking the token already on the other side swaps the two sides.
 
 ### Testnet mode
 
-- A switch at the foot of the network list and in settings swaps every list to testnet networks.
-- The card is marked "Testnet", dollar values are hidden, and routes use the Arbitrum bridge only.
+- A switch at the foot of the network list and in settings swaps every list to testnets.
+- The card is marked "Testnet", dollar values are hidden, and routes use only the Arbitrum Bridge or Circle CCTP.
 
 ### Card and routes
 

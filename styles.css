@@ -66,7 +66,8 @@ input:focus-visible { outline: none; }
 .tok { position: relative; display: inline-block; flex: none; }
 .tok-img, .tok-mono { position: absolute; inset: 0; border-radius: 50%; background-color: #262626; background-repeat: no-repeat; }
 .tok-mono { display: grid; place-items: center; font-weight: 500; letter-spacing: -0.02em; }
-.tok-badge { position: absolute; right: -3px; bottom: -3px; border-radius: 50%; display: block; }
+/* A grid box, so the network icon is placed by the box and not by a line of text. Small badges used to sag below the logo and get clipped. */
+.tok-badge { position: absolute; right: -3px; bottom: -3px; border-radius: 50%; display: grid; place-items: center; line-height: 0; }
 .chain-ic { display: inline-grid; place-items: center; border-radius: 50%; overflow: hidden; flex: none; }
 .chain-ic img { object-fit: contain; }
 .allnet-ic { display: inline-grid; grid-template-columns: 1fr 1fr; gap: 2px; padding: 4px; border-radius: 50%; background: #262626; flex: none; }
@@ -336,7 +337,8 @@ kbd + kbd { margin-left: 0; }
 .field input::placeholder { color: var(--text-4); }
 .field-sm { height: 38px; border-radius: 10px; gap: 8px; padding: 0 8px 0 10px; margin-right: 6px; }
 .field-sm input { font-size: 13.5px; }
-.recents { display: flex; align-items: center; gap: 6px; padding: 10px 6px 0 4px; overflow-x: auto; flex: none; scrollbar-width: none; }
+/* This row scrolls sideways, which clips anything past its edges. The bottom padding keeps the badge ring inside; the margin keeps the layout where it was. */
+.recents { display: flex; align-items: center; gap: 6px; padding: 10px 6px 4px 4px; margin-bottom: -4px; overflow-x: auto; flex: none; scrollbar-width: none; }
 .recents::-webkit-scrollbar { display: none; }
 .recents-label { font-size: 12.5px; color: var(--text-4); margin-right: 2px; }
 .recent { display: inline-flex; align-items: center; gap: 8px; height: 30px; padding: 0 11px 0 5px; border-radius: 999px; background: rgba(255, 255, 255, 0.06); font-size: 13px; font-weight: 500; white-space: nowrap; transition: background 0.12s; }
